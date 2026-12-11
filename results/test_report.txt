@@ -1,0 +1,25 @@
+====================================================
+TEST SET EVALUATION REPORT
+Checkpoint: best_deepfake_model.pth (Epoch 14)
+====================================================
+Overall Accuracy : 86.33%
+Overall ROC-AUC  : 0.9299
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        REAL     0.8263    0.9200    0.8707       150
+        FAKE     0.9098    0.8067    0.8551       150
+
+    accuracy                         0.8633       300
+   macro avg     0.8681    0.8633    0.8629       300
+weighted avg     0.8681    0.8633    0.8629       300
+
+Per-Method Accuracy Breakdown:
+        Method  Videos  Accuracy (%)
+     Deepfakes      30         96.67
+     Face2Face      30         83.33
+   FaceShifter      30         76.67
+      FaceSwap      30         80.00
+NeuralTextures      30         66.67
+      original     150         92.00

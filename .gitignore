@@ -1,0 +1,43 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Dataset & extracted face crops (~17.1 GB)
+dataset/
+*.tar
+*.zip
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Logs & generated preview images
+verify_problems.csv
+results/prediction_preview.jpg
+
+# Redundant training checkpoint (keep best_deepfake_model.pth via Git LFS)
+saved_models/final_deepfake_model.pth
+
+# Python caches & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter & IDE files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS & environment secrets
+.DS_Store
+Thumbs.db
+.env
+.env.*

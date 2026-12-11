@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.2.2+cpu
+torchvision==0.17.2+cpu
+facenet-pytorch==2.6.0
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+pillow==10.2.0
+streamlit==1.41.1
+altair==5.5.0
+pandas==2.2.3
+requests==2.32.3
+tqdm==4.67.1
+
